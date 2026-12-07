@@ -484,3 +484,286 @@ footer .identificacao-footer p:first-child {
     font-size: 18px;
     font-weight: 600;
 }
+
+/* ========================================
+   RESPONSIVIDADE PARA TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    header {
+        padding: 20px 30px;
+    }
+
+    nav a {
+        margin-left: 20px;
+    }
+
+    .inicio {
+        padding: 40px 30px;
+        gap: 40px;
+    }
+
+    .inicio img {
+        width: 240px;
+    }
+
+    #sobre,
+    #habilidades,
+    #formacao,
+    #projetos,
+    #contato {
+        display: flex;
+        flex-direction: column;
+        padding: 40px 30px;
+        gap: 30px;
+    }
+
+    #sobre .titulo,
+    #sobre .texto,
+    #habilidades .titulo-habilidades,
+    #habilidades .icones-habilidades,
+    #formacao .titulo-formacao,
+    #formacao .texto-formacao,
+    #projetos .titulo-projetos,
+    #projetos .lista-projetos,
+    #contato .titulo-contato,
+    #contato .lista-contatos {
+        width: 100%;
+    }
+
+    #projetos .titulo-projetos {
+        padding-right: 0;
+    }
+
+    .icones-habilidades {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    #projetos .lista-projetos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    #projetos .card-projeto img {
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    #contato .lista-contatos {
+        flex-wrap: wrap;
+    }
+
+    #contato .card-contato {
+        min-width: 220px;
+    }
+
+    #contato .card-contato img {
+        flex-shrink: 0;
+    }
+
+    #contato .card-contato a {
+        overflow-wrap: anywhere;
+    }
+
+    footer {
+        padding: 25px 30px;
+        gap: 20px;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVIDADE PARA CELULARES
+======================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .inicio {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 30px 20px;
+        gap: 25px;
+        min-height: auto;
+    }
+
+    .texto-inicio {
+        width: 100%;
+    }
+
+    .inicio img {
+        width: 220px;
+        max-width: 100%;
+    }
+
+    .inicio h3,
+    .inicio h3 span {
+        font-size: 30px;
+    }
+
+    .inicio p {
+        line-height: 1.6;
+        margin-top: 10px;
+    }
+
+    .botoes {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    #sobre,
+    #habilidades,
+    #formacao,
+    #projetos,
+    #contato {
+        padding: 30px 20px;
+        gap: 25px;
+        margin: 15px 10px;
+        border-radius: 16px;
+    }
+
+    #sobre .titulo p,
+    #sobre .titulo p span,
+    #habilidades .titulo-habilidades p,
+    #habilidades .titulo-habilidades p span,
+    #formacao .titulo-formacao p,
+    #formacao .titulo-formacao p span,
+    #projetos .titulo-projetos p,
+    #projetos .titulo-projetos p span,
+    #contato .chamada-contato,
+    #contato .chamada-contato span {
+        font-size: 28px;
+    }
+
+    #sobre .titulo h2,
+    #habilidades .titulo-habilidades h2,
+    #formacao .titulo-formacao h2,
+    #projetos .titulo-projetos h2,
+    #contato .titulo-contato h2 {
+        font-size: 18px;
+    }
+
+    #sobre .texto p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    #habilidades .icones-habilidades {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .icones-habilidades img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .habilidade p {
+        font-size: 13px;
+    }
+
+    #formacao .item-formacao {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 20px 0;
+    }
+
+    #formacao .item-formacao h3 {
+        font-size: 18px;
+    }
+
+    #formacao .texto-formacao p {
+        font-size: 14px;
+    }
+
+    #projetos .lista-projetos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #projetos .card-projeto {
+        width: 100%;
+    }
+
+    #projetos .card-projeto img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    #projetos .card-projeto h3 {
+        font-size: 22px;
+    }
+
+    #projetos .card-projeto p {
+        font-size: 15px;
+    }
+
+    #contato .lista-contatos {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #contato .card-contato {
+        width: 100%;
+        min-width: 0;
+        padding: 20px;
+    }
+
+    #contato .card-contato img {
+        width: 32px;
+        height: 32px;
+    }
+
+    #contato .card-contato p {
+        font-size: 13px;
+    }
+
+    #contato .descricao-contato {
+        font-size: 16px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    footer .frase-footer p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+}
